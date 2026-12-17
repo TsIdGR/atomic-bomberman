@@ -2545,7 +2545,7 @@ int runGame(int argc, char** argv, bool& again) {
                                 [&]() { screen = Screen::Options; });
                 }
             }
-            touch.draw(renderer, w, h);
+            // touch.draw(renderer, w, h);
             ++frame;
             if (opt.resultShot && screen == Screen::Match && world.roundOver() && roundOverSteps == 50) {
                 if (!opt.screenshot.empty()) writePpm(opt.screenshot, w, h);
